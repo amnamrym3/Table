@@ -1,0 +1,40 @@
+
+       body
+       {
+         background-color: grey;
+       }
+       input[type=button],[type=reset]
+        {
+         box-shadow: 5px 5px 5px green;
+         width:100px;
+         height:100px;
+         font-size:50px;
+         font-weight:bold;
+         border-radius: 50%;         
+        }
+         input[type=text]
+         {
+            box-shadow: 5px 5px 5px greenyellow;
+            width: 355px;
+            border-radius: 30px;
+            font-weight: bold;
+            padding: 30px;
+            font-size: 50px;
+         
+         }
+        
+         span
+         {
+            color: brown;
+            background-color: bisque;
+            font-size: 60px;
+            font-style: italic;
+         }
+
+        
+
+         input[type=reset]
+         {
+   
+            background-color:red;
+         }
